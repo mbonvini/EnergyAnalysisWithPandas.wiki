@@ -97,29 +97,29 @@ to a new value (watts to kilowatts).
 
 ### Code and results
 
-Now I suggest you to look at the [script](https://github.com/mbonvini/EnergyAnalysisWithPadas/blob/master/script.py) and how the data
+Now I suggest you to look at the [script](https://github.com/mbonvini/EnergyAnalysisWithPandas/blob/master/script.py) and how the data
 are processed.
 Below there are few images created by the script.
 
 #### Power consumption of the houses
 This plot shows the power consumption of the different houses over time period being analyzed.
 
-![Power consumption by the houses](https://raw.githubusercontent.com/mbonvini/EnergyAnalysisWithPadas/master/imgs/figure_1.png)
+![Power consumption by the houses](https://raw.githubusercontent.com/mbonvini/EnergyAnalysisWithPandas/master/imgs/figure_1.png)
 
 #### Energy used by the houses
 This plot shows the energy used by the different houses over the time period being analyzed.
 
-![Energy used by the houses](https://raw.githubusercontent.com/mbonvini/EnergyAnalysisWithPadas/master/imgs/figure_2.png)
+![Energy used by the houses](https://raw.githubusercontent.com/mbonvini/EnergyAnalysisWithPandas/master/imgs/figure_2.png)
 
 #### Power consumption per hour of the day
 This plot shows the power consumption grouped by hour of the day. Such a plot can be helpful
 in identifying patterns of usage or hours when the loads are generally higher.
 
-![Power consumption per hour](https://raw.githubusercontent.com/mbonvini/EnergyAnalysisWithPadas/master/imgs/figure_3.png)
+![Power consumption per hour](https://raw.githubusercontent.com/mbonvini/EnergyAnalysisWithPandas/master/imgs/figure_3.png)
 
 #### Load duration curve
 The load duration curve is a plot that help understand how much time is spent when the power consumption
 is in a certain range. Such a plot helps understand which operational conditions should be
 improved to obtain substantial savings.
 
-![Load duration curve](https://raw.githubusercontent.com/mbonvini/EnergyAnalysisWithPadas/master/imgs/figure_4.png)
+![Load duration curve](https://raw.githubusercontent.com/mbonvini/EnergyAnalysisWithPandas/master/imgs/figure_4.png)
