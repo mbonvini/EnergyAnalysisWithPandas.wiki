@@ -87,10 +87,23 @@ values_W = [1.0, 1.2, 3.05]
 basically every value of the original list has been mapped via the lambda function
 to a new value (watts to kilowatts).
 
-![Power consumption of the houses](https://raw.githubusercontent.com/mbonvini/EnergyAnalysisWithPadas/master/imgs/figure_1.png)
+Now I suggest you to look at the [script](https://github.com/mbonvini/EnergyAnalysisWithPadas/blob/master/script.py) and how the data
+are processed.
 
-![Power consumption of the houses](https://raw.githubusercontent.com/mbonvini/EnergyAnalysisWithPadas/master/imgs/figure_2.png)
+Below there are few images created by the script.
 
-![Power consumption of the houses](https://raw.githubusercontent.com/mbonvini/EnergyAnalysisWithPadas/master/imgs/figure_3.png)
+### Power consumption of the houses
 
-![Power consumption of the houses](https://raw.githubusercontent.com/mbonvini/EnergyAnalysisWithPadas/master/imgs/figure_4.png)
+![Power consumption by the houses](https://raw.githubusercontent.com/mbonvini/EnergyAnalysisWithPadas/master/imgs/figure_1.png)
+
+### Energy used by the houses
+
+![Energy used by the houses](https://raw.githubusercontent.com/mbonvini/EnergyAnalysisWithPadas/master/imgs/figure_2.png)
+
+### Power consumption per hour of the day
+
+![Power consumption per hour](https://raw.githubusercontent.com/mbonvini/EnergyAnalysisWithPadas/master/imgs/figure_3.png)
+
+### Load duration curve
+
+![Load duration curve](https://raw.githubusercontent.com/mbonvini/EnergyAnalysisWithPadas/master/imgs/figure_4.png)
