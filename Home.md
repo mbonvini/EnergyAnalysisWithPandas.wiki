@@ -20,6 +20,9 @@ up to few GB.
 
 Now we're ready for the `Panel`. The `Panel` is the natural extension of the `DataFrame` and can be seen as a 3D table, or a collection of multiple `DataFrames`.
 
+![Power consumption by the houses](https://raw.githubusercontent.com/mbonvini/EnergyAnalysisWithPandas/master/imgs/panel.png)
+
+
 ### Using Pandas' Panel
 
 I'd like to show how to use a `Panel` in order to quickly visualize data and explore
